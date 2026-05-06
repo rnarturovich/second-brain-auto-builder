@@ -1,0 +1,64 @@
+{
+  "_archetype": "Creative who built an audience but lost the love for the work",
+  "input": "I think I'm done with this. The work itself I still love — sitting and writing, sketching, the actual making part. But everything around it is killing me. The Instagram. The 'building in public'. The DMs. The clients who want a free logo because they're 'starting out'. I have 47k followers and I made $32k last year. That's less than the bartender at the place across from my studio. I keep thinking about quitting but then what? Going back to corporate? My partner asks me every two weeks if I'm 'sure about this' and I want to scream. But also I love the work. I just hate the business of the work. Maybe I need an agent? Or to charge more? But every time I raise prices someone unfollows me with a story complaining about it. Maybe I should just go back to a job and do this as a hobby like I used to. But the idea of asking for time off to take my dog to the vet again makes me want to die. I dont know what I want anymore. I used to know.",
+  "output": {
+    "topics": [
+      {"name": "The work vs. the business of the work"},
+      {"name": "Money — current state and viable shape"},
+      {"name": "Identity rupture", "subtopics": ["Hobbyist", "Professional", "Employed creative"]},
+      {"name": "Boundary erosion"}
+    ],
+    "key_insights": [
+      "You don't have a creative crisis. You have a business-model crisis dressed up as one. The work itself is still loved",
+      "$32k on 47k followers is a monetization problem, not an audience problem. Most creators with that audience earn 3-5x more — the gap isn't talent, it's pricing and offer",
+      "The 'going back to corporate' fantasy isn't about wanting a job. It's about wanting permission to stop performing the visibility-game",
+      "The unfollow-when-you-raise-prices loop is the single most expensive habit in this dump. Every other problem flows from this one"
+    ],
+    "patterns": [
+      {
+        "type": "contradiction",
+        "observation": "You say you want to quit but also that you can't imagine asking for time off for a vet visit. You want neither version of yourself",
+        "implication": "The decision isn't 'creative vs corporate' — it's a third option neither of those frames offers. You need a structure that protects autonomy AND income"
+      },
+      {
+        "type": "hidden_priority",
+        "observation": "Autonomy appears as a value four times (vet visit, free logo refusal, partner's questioning, raising prices) but is never named directly",
+        "implication": "Autonomy is your core driver — louder than money, louder than creative output. Any solution that erodes it will fail regardless of pay"
+      },
+      {
+        "type": "emotional_signal",
+        "observation": "Two sentences end with 'I don't know what I want anymore' and 'makes me want to die'. The intensity is high and the resignation is recent — 'I used to know' marks a turning point",
+        "implication": "You're not in long-term burnout. You're in acute decision-fatigue from running a model that worked at one scale and broke at another. Acute = treatable with a structural change, not a sabbatical"
+      },
+      {
+        "type": "repeated_theme",
+        "observation": "Followers, prices, unfollow, free logo, $32k — financial signals appear seven times. Creative output signals appear twice",
+        "implication": "Despite the framing as a creative crisis, the dump is 70% economics. Lead with the economic fix, not the soul-search"
+      }
+    ],
+    "connections": [
+      "The free-logo askers and the unfollowers-on-price-raises are the same audience segment — they cost you energy, not money. Removing them from your pipeline solves multiple problems at once",
+      "The partner asking 'are you sure about this' and the impulse to scream are connected — you don't doubt the path, you doubt your ability to defend it under questioning",
+      "The bartender comparison and the corporate fantasy are both about visible legibility — you want a path your life can be explained in"
+    ],
+    "next_steps": [
+      "Run the math: if you 4x your top 10% client price and lose 50% of the price-sensitive audience, what's your revenue? Do this calculation this week. The answer often shows the unfollow-fear is irrational",
+      "Build one offer that is too expensive for the free-logo crowd to engage with. Not a small price hike — a 5x. Audience-segmentation through price is the only protection from the bottom 80%",
+      "Talk to two creators with similar audience sizes who earn $100k+. Not for advice — for evidence that the gap is structural, not personal",
+      "Have one direct conversation with your partner: 'this is what I'm trying. ask me about it in 90 days, not every two weeks.' Time-box the questioning"
+    ],
+    "ignore_list": [
+      "Going back to corporate as a real option — it's a fantasy of relief, not a plan",
+      "Instagram followers as a metric — your business is built on the wrong number",
+      "Anyone who unfollows over a price post",
+      "The 'maybe I need an agent' option until you've tested raising prices yourself"
+    ],
+    "thinking_profile": {
+      "tendency": "You tend to frame structural problems as identity ones. The creative-vs-corporate frame appears three times, but the actual dilemma is pricing and audience-segmentation",
+      "priority": "You prioritize autonomy over income, but you've built a business that taxes both. The next move has to protect autonomy first",
+      "struggle": "You struggle with audience-pleasing as a business strategy. Every price decision becomes a performance for the cheapest 20% of your followers — and that's the cohort you most need to lose"
+    },
+    "confidence": 0.88,
+    "input_size_words": 207
+  }
+}

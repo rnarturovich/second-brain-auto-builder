@@ -1,0 +1,64 @@
+{
+  "_archetype": "Founder spinning between business models, can't commit",
+  "input": "ok so I've been thinking about this for like 3 weeks now. I want to start something online. Maybe SaaS. SaaS would be cool because it's recurring and scalable but I dont have a technical co-founder and I cant code that well. So maybe agency? Agency I could start tomorrow but its trading time for money. Or content? I keep seeing people on twitter make money from content. But content is slow. I also think about a course but feels saturated. I dont know. Every option has a downside. I'm 28 and havent started anything yet. My friends are buying houses. I keep researching tools — bubble, webflow, framer, shopify — but havent built anything. Maybe I should just pick one for 30 days and see. Or maybe I should ask people what they actually need first. Or maybe I'm overthinking and should just start. I dont know. I just want to make money but also build something I'm proud of. I keep telling my girlfriend ill start next monday. Its been 6 mondays.",
+  "output": {
+    "topics": [
+      {"name": "Online business path", "subtopics": ["SaaS", "Agency", "Content", "Course"]},
+      {"name": "Decision paralysis"},
+      {"name": "External pressure", "subtopics": ["Friends", "Age", "Girlfriend"]},
+      {"name": "Tool research as procrastination"}
+    ],
+    "key_insights": [
+      "The decision is not about which path — every path you've considered is viable. The decision is about your tolerance for committing to one without external validation",
+      "You measure progress by 'starting' — but the bottleneck isn't starting, it's the act of choosing under uncertainty",
+      "You've spent more time on tool research than on testing any one direction with a real person — research is feeling like progress",
+      "Your timeline ('6 mondays') is the most honest data point in the dump. You aren't stuck for lack of options, you're stuck because none of them are forced"
+    ],
+    "patterns": [
+      {
+        "type": "repeated_theme",
+        "observation": "You compare options 5 times in 200 words (SaaS vs agency, content vs course, Bubble vs Webflow) but never run a single test",
+        "implication": "Your loop is comparison, not validation. The next step is talking to one person, not researching one more tool"
+      },
+      {
+        "type": "contradiction",
+        "observation": "You say you want recurring revenue (SaaS) but also say you want to start tomorrow (agency). These are different time-horizons fighting for the same decision",
+        "implication": "You're trying to optimize for both 'fast' and 'big' simultaneously. You'll have to pick a horizon before you can pick a path"
+      },
+      {
+        "type": "hidden_priority",
+        "observation": "Money is mentioned twice but 'proud' is only mentioned once. Friends buying houses is mentioned once. The frame is comparative: how you stack against peers",
+        "implication": "The real motivator may be social, not financial. The path you choose should give visible progress to people in your life, not just bank balance"
+      },
+      {
+        "type": "emotional_signal",
+        "observation": "The phrase 'I don't know' appears three times. The hesitation isn't about which option is best — it's about being held accountable for the choice if it fails",
+        "implication": "The cost you're avoiding is the regret of picking wrong. Until that fear is named directly, no plan will stick"
+      }
+    ],
+    "connections": [
+      "Tool research and option-comparison are the same loop — both let you feel productive without committing",
+      "The 6-monday pattern and the friends-buying-houses pressure are linked: external timeline becomes procrastination fuel because you fear missing it visibly",
+      "Content can serve any of the other paths (SaaS, agency, course) — picking content first removes the option-paralysis without picking a final path"
+    ],
+    "next_steps": [
+      "Pick agency or content — these are the only two with same-week feedback. SaaS and course require months of build before you learn anything",
+      "Talk to 5 people who fit your imagined customer profile this week. Not pitch — just ask 'what's the most expensive recurring problem you have right now?'. Do not start anything until you've had those 5 conversations",
+      "Set a public commitment: tell your girlfriend (and one friend) what you're picking and a 30-day milestone. The 6-monday pattern only breaks under social cost",
+      "Block 'researching tools' from your week for 30 days. If you catch yourself comparing platforms, you're back in the loop"
+    ],
+    "ignore_list": [
+      "All tool comparisons (Bubble, Webflow, Framer, Shopify) until you have a paying customer",
+      "The course idea — saturated, slow, doesn't fit your stated timeline",
+      "Your friends' houses — they're a feeling, not a strategy",
+      "Reading more Twitter threads about online business"
+    ],
+    "thinking_profile": {
+      "tendency": "You tend to research three options before testing one — the words 'maybe' and 'or' appear 12 times in 200 words. Research replaces validation in your loop",
+      "priority": "You prioritize avoiding the wrong choice over making any choice. The risk you're optimizing against is regret, not failure",
+      "struggle": "You struggle to commit to a path until external pressure forces you. 'Maybe Monday' has happened six times — your default is delay until something outside you intervenes"
+    },
+    "confidence": 0.84,
+    "input_size_words": 197
+  }
+}

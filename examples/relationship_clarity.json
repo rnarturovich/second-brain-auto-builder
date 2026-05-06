@@ -1,0 +1,64 @@
+{
+  "_archetype": "Person trying to figure out if a long-term relationship is right",
+  "input": "I've been with him 4 years. He's good. Like genuinely good. Stable, kind, would be a great dad. My family loves him. But sometimes I just feel like... is this it? Like is this what the rest of my life looks like? I love him but I don't know if I'm IN love anymore. We don't fight. We don't really talk about anything deep either. He works in finance, I write, our worlds barely overlap. He thinks my work is cute. I hate when he says cute. Maybe I'm just bored. Maybe I'm idealizing what relationships look like in my head. My therapist says all long relationships have this phase. My best friend says trust your gut. They're saying opposite things. I keep imagining what life would look like alone or with someone else and feeling guilty for imagining. He just bought a ring last month I think — I saw the receipt. I have like 3 months max to figure this out. I keep avoiding the conversation. We had brunch yesterday and I almost cried into my eggs.",
+  "output": {
+    "topics": [
+      {"name": "Relationship status", "subtopics": ["Love vs in-love", "Compatibility", "Longevity"]},
+      {"name": "External pressure", "subtopics": ["Family approval", "Imminent proposal"]},
+      {"name": "Conflicting advice"},
+      {"name": "Avoidance patterns"}
+    ],
+    "key_insights": [
+      "The decision has already started without you. The ring puts a real, dated deadline on it. You don't have a year to figure this out — you have weeks",
+      "'He thinks my work is cute' is the most loaded sentence in the dump. It encodes a fundamental asymmetry: you take your work seriously and he doesn't. That gap is unlikely to close in finance vs writing",
+      "Your therapist's frame ('all long relationships have this phase') is not necessarily wrong — but it's also the frame that makes leaving impossible. It pathologizes any doubt as predictable",
+      "The fact that you almost cried at brunch over eggs means your body is already past the framework you're using. You're trying to think your way to an answer your nervous system already gave"
+    ],
+    "patterns": [
+      {
+        "type": "contradiction",
+        "observation": "You say 'we don't fight' as a positive but in the same paragraph note 'we don't really talk about anything deep'. The lack of conflict and the lack of depth are the same fact, framed twice",
+        "implication": "Peaceful and shallow are the same surface. You've been calling 'no fights' a strength when it's actually a sign of disengagement"
+      },
+      {
+        "type": "hidden_priority",
+        "observation": "Family approval, friend approval, therapist approval — three approval signals appear, all from outside the relationship. Your own assessment doesn't appear as its own signal",
+        "implication": "You're staying based on external validation of the relationship, not internal experience of it. This is the failure mode that produces 10-year regrets"
+      },
+      {
+        "type": "emotional_signal",
+        "observation": "Guilt appears explicitly once ('feeling guilty for imagining'). The crying-at-brunch and the dread of the word 'cute' are pre-verbal signals — your body is naming what your language can't",
+        "implication": "The guilt is doing real work — it's stopping you from giving your imagination weight as data. But your imagination, your dread, and your tears ARE data. They're the only data your therapist's frame doesn't have"
+      },
+      {
+        "type": "repeated_theme",
+        "observation": "You name what's good about him three times (stable, kind, great dad, family loves him) and what's missing once (depth). The list isn't balanced because the missing thing is harder to point at",
+        "implication": "What's missing is one thing — but it's load-bearing. Comparing 'three goods vs one missing' is the wrong math. The math is whether the missing thing is acceptable forever"
+      }
+    ],
+    "connections": [
+      "The ring deadline and the avoidance pattern are linked — every day of avoidance increases his investment, which increases the social cost of the answer he might not want to hear",
+      "Your therapist's frame and your family's approval reinforce each other into a single message: 'this is what good relationships look like, stop looking'. That message may be right, but it's also the message that makes leaving impossible to consider",
+      "Your work being called 'cute' and feeling like 'is this it?' are the same fact — your scale of self isn't matched in the relationship. He thinks small of you in a tender way"
+    ],
+    "next_steps": [
+      "Have the deep conversation you've been avoiding within 14 days — before the ring shows up. Not about leaving. About whether what's missing is namable to him and whether it can change",
+      "Write down, alone, what you're imagining when you imagine 'life with someone else'. Not as fantasy — as data. What is it specifically that's there that isn't here? Name it in three words",
+      "Notice when your body says no (the eggs, the cute) and write it down as it happens. Three weeks of this is more honest data than three years of advice",
+      "Tell your best friend what's actually at stake (the ring). She's currently advising on a different question than you're asking"
+    ],
+    "ignore_list": [
+      "Family opinions on the relationship — they don't have access to the data that matters",
+      "The 'maybe I'm idealizing' frame — it's a way to dismiss your own observations as defects",
+      "Anyone who can answer this for you, including your therapist. The answer isn't in advice",
+      "The clock on figuring it out — pretending you have more time than you do"
+    ],
+    "thinking_profile": {
+      "tendency": "You tend to seek external validation before trusting internal signals. Three voices (therapist, friend, family) appear before any of your own assessments do",
+      "priority": "You prioritize being a good partner over being honest about whether the partnership fits you. The framing throughout is duty-shaped, not desire-shaped",
+      "struggle": "You struggle to give your imagination and your body the same weight you give expert opinion. The clearest signals in the dump (crying, dreading 'cute', the ring deadline) are noted but not acted on"
+    },
+    "confidence": 0.83,
+    "input_size_words": 200
+  }
+}

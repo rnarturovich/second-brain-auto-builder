@@ -1,0 +1,64 @@
+{
+  "_archetype": "Mid-career professional considering a major job change",
+  "input": "I've been at the same company 8 years. Senior PM now, $185k base, good options. The work is fine. The people are mostly fine. But I'm bored. Like genuinely bored. I've been thinking about leaving for almost a year but every time I look at offers — Stripe, Notion, two early-stage things — they're either lateral pay or ask me to take 30% pay cut for equity that probably won't pay out. My wife is supportive but she's also the one who paid the mortgage when I was unemployed in 2018. I dont want to do that to her again. But also I've been thinking, am I bored or am I burnt out and confusing the two? My therapist says I'm bored. I think she's right. The thing I keep coming back to is starting my own thing — but my own thing what? I have no idea. I just know if I'm going to take a risk it should be the big one not a small one. Maybe I just need a sabbatical. Maybe I need to talk to a recruiter. Maybe I need to read more. I've been reading 'Buy Then Build' for 4 months. Still on chapter 3.",
+  "output": {
+    "topics": [
+      {"name": "Career boredom vs burnout"},
+      {"name": "Risk-pay tradeoffs", "subtopics": ["Lateral", "Equity-heavy", "Self-employed"]},
+      {"name": "Spousal context"},
+      {"name": "Stalled inputs", "subtopics": ["Reading", "Recruiter calls"]}
+    ],
+    "key_insights": [
+      "You've already diagnosed yourself correctly — you're bored, not burnt out — but you haven't acted on the diagnosis. The gap is execution, not understanding",
+      "Lateral offers from Stripe and Notion are not the answer because they don't fix the underlying issue. New job, same boredom risk in 18 months",
+      "The 30% pay cut for equity at early-stage companies is worse than it looks — it's not a 30% cut, it's a 100% cut on the upside if it doesn't hit. You're risk-averse for a reason",
+      "Your real option is the one you've named once and haven't sized: starting your own thing. Until you actually evaluate it as a real option, every other comparison is theatre"
+    ],
+    "patterns": [
+      {
+        "type": "hidden_priority",
+        "observation": "Your wife appears in the dump as the person you don't want to fail in front of, not as a partner in the decision. The 2018 unemployment shows up as a memory, not a current conversation",
+        "implication": "You're carrying a 6-year-old debt of not-failing-her. Until you address it explicitly with her, it'll veto every risk-on option silently"
+      },
+      {
+        "type": "contradiction",
+        "observation": "You say 'if I'm going to take a risk it should be the big one' but every option you've listed is small (lateral pay, sabbatical, recruiter call, reading). You're talking big and shopping small",
+        "implication": "Your appetite is bigger than your moves. Either size up the moves or admit the appetite was performative — but the current gap is the source of the boredom-stuckness loop"
+      },
+      {
+        "type": "repeated_theme",
+        "observation": "The phrase 'maybe I just need' appears three times (sabbatical, recruiter, more reading). Each one is a smaller, safer version of the actual question",
+        "implication": "You keep proposing intermediate steps that defer the real decision. None of them resolve boredom — they manage anxiety about the decision"
+      },
+      {
+        "type": "emotional_signal",
+        "observation": "'Buy Then Build' for 4 months, still on chapter 3 — you've stalled in research not because the book is hard but because finishing it would make the next step undeniable",
+        "implication": "The book is the threshold. If you finish it, you have to act on what you read. Avoiding the last 80% of a book is avoidance behavior, not a reading problem"
+      }
+    ],
+    "connections": [
+      "The 2018 memory and the slow-read book are the same self-protection mechanism — both keep you from committing to a move that could fail in front of your wife",
+      "Your boredom and your large risk-appetite are linked: you've outgrown the role, and small moves wouldn't engage you. That's why lateral offers aren't tempting",
+      "The 'buy a business' path solves three problems at once — engagement, equity exposure, and a financial story your wife can underwrite. It's the option you've been circling without naming"
+    ],
+    "next_steps": [
+      "This week: have one explicit conversation with your wife about the 2018 fear. Not 'should I quit?' — 'I think I'm carrying something from 2018 and I want to talk about it'. The decision can't move until that does",
+      "Finish 'Buy Then Build' in the next 14 days. Block the time. The book is the gate; closing it changes what's possible",
+      "Stop taking recruiter calls. They're free dopamine for the bored brain and they pull you toward lateral moves that won't fix anything",
+      "Pick ONE of: small business acquisition, starting from scratch, joining as #2 at an early-stage company. Spend 30 days only on that one path. After 30 days, decide based on what you learned, not what you imagined"
+    ],
+    "ignore_list": [
+      "Stripe, Notion, and any other big-tech lateral offer — they're a comfort distraction",
+      "The sabbatical idea — sabbaticals fix burnout, you're bored",
+      "Reading any new business book until 'Buy Then Build' is finished",
+      "Any decision that doesn't involve a real conversation with your wife first"
+    ],
+    "thinking_profile": {
+      "tendency": "You tend to substitute research for action. The 'still on chapter 3 after 4 months' pattern is your default — staying in input mode lets you feel like you're moving without exposing yourself",
+      "priority": "You prioritize protecting your wife from another 2018 over almost everything else, including your own engagement at work. This is unspoken but it's the strongest force in the dump",
+      "struggle": "You struggle with making decisions that have asymmetric downside risk in your marriage. Every option that could fail visibly gets filtered out before it's evaluated"
+    },
+    "confidence": 0.86,
+    "input_size_words": 213
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/second-brain-auto-builder/schemas/second_brain_output.schema.json",
+  "title": "SecondBrainOutput",
+  "description": "Structured analysis of an unstructured brain dump. Seven required sections, each with strict shape so downstream tools can parse reliably.",
+  "type": "object",
+  "required": [
+    "topics",
+    "key_insights",
+    "patterns",
+    "connections",
+    "next_steps",
+    "ignore_list",
+    "thinking_profile",
+    "confidence",
+    "input_size_words"
+  ],
+  "properties": {
+    "topics": {
+      "type": "array",
+      "description": "Main areas of thinking. 2-6 items. Categories, not actions.",
+      "minItems": 2,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string", "minLength": 2 },
+          "subtopics": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 2 },
+            "maxItems": 5
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "key_insights": {
+      "type": "array",
+      "description": "Claims about what's true about the situation. 3-5 items.",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": { "type": "string", "minLength": 15 }
+    },
+    "patterns": {
+      "type": "array",
+      "description": "Repeated themes, hidden priorities, contradictions, emotional signals.",
+      "minItems": 2,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["type", "observation", "implication"],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["repeated_theme", "hidden_priority", "contradiction", "emotional_signal"]
+          },
+          "observation": { "type": "string", "minLength": 15 },
+          "implication": { "type": "string", "minLength": 15 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "connections": {
+      "type": "array",
+      "description": "How topics relate. 2-4 items.",
+      "minItems": 2,
+      "maxItems": 4,
+      "items": { "type": "string", "minLength": 15 }
+    },
+    "next_steps": {
+      "type": "array",
+      "description": "Specific actions tied to this input. 1-4 items. Never generic.",
+      "minItems": 1,
+      "maxItems": 4,
+      "items": { "type": "string", "minLength": 20 }
+    },
+    "ignore_list": {
+      "type": "array",
+      "description": "What the user should stop spending energy on right now. 1-4 items.",
+      "minItems": 1,
+      "maxItems": 4,
+      "items": { "type": "string", "minLength": 10 }
+    },
+    "thinking_profile": {
+      "type": "object",
+      "description": "Three direct-address statements about HOW the user thinks. The signature feature.",
+      "required": ["tendency", "priority", "struggle"],
+      "properties": {
+        "tendency": {
+          "type": "string",
+          "minLength": 30,
+          "pattern": "^(You tend to|You often|You usually).*"
+        },
+        "priority": {
+          "type": "string",
+          "minLength": 30,
+          "pattern": "^(You prioritize|You value|You optimize).*"
+        },
+        "struggle": {
+          "type": "string",
+          "minLength": 30,
+          "pattern": "^(You struggle|You hesitate|You resist|You avoid).*"
+        }
+      },
+      "additionalProperties": false
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Honest estimate that analysis is grounded in input. Below 0.6 = thin/vague input."
+    },
+    "input_size_words": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "warnings": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Optional flags about input quality, edge cases, or analyst hesitation."
+    }
+  },
+  "additionalProperties": false
+}
